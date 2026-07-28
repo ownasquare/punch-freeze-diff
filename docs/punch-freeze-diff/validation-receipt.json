@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "automation_id": "1000-apps-lane-13-property-facilities-construction",
+  "app": "punch-freeze-diff",
+  "validated_at": "2026-07-27T18:33:47-07:00",
+  "proof_class": "local_open_source_experiment",
+  "tests_passed": true,
+  "secret_scan_passed": true,
+  "license_check_passed": true,
+  "package_install_smoke_passed": true,
+  "local_workflow_proof": {
+    "status": "passed",
+    "details": "The production preview accepted the invented earlier and current CSV fixtures through the in-app Browser, rendered five automatic source-linked changes, preserved old and new values, and produced no horizontal page overflow."
+  },
+  "browser_proof": {
+    "status": "passed",
+    "details": "The in-app Browser verified the production-preview URL and title, meaningful semantic DOM, both file selections, automatic inline results, five source-evidence rows, zero warning or error logs, and no Vite error overlay. Repository Playwright supplied the reproducible six-project accessibility and responsive matrix."
+  },
+  "environment": {
+    "operating_system": "macOS",
+    "runtime": "Node.js 20.19-compatible project with npm",
+    "browser": "Codex in-app Browser and Playwright Chromium",
+    "data_integrity": "invented_fixture_data_only"
+  },
+  "scope": [
+    "bounded local RFC 4180 CSV parsing",
+    "stable punch-item identity validation",
+    "deterministic added, removed, reopened, closed, and field-change classification",
+    "source-row and literal old/new evidence",
+    "formula-safe local CSV and Markdown exports",
+    "two-essential-file-selection minimum-interaction workflow",
+    "friendly fail-closed recovery",
+    "keyboard and automated accessibility behavior",
+    "phone, tablet, and desktop responsive behavior",
+    "automatic light and dark appearance",
+    "package, dependency, license, credential-shape, and repository-policy audit"
+  ],
+  "results": {
+    "tests_passed": true,
+    "unit_test_files": 4,
+    "unit_test_count": 32,
+    "playwright_active_test_count": 25,
+    "playwright_intentional_matrix_skip_count": 65,
+    "playwright_failure_count": 0,
+    "format_check_passed": true,
+    "format_file_count": 20,
+    "lint_check_passed": true,
+    "lint_file_count": 21,
+    "type_check_passed": true,
+    "build_passed": true,
+    "project_audit_passed": true,
+    "project_audit_file_count": 33,
+    "credential_finding_count": 0,
+    "policy_finding_count": 0,
+    "runtime_dependency_count": 0,
+    "dependency_audit_passed": true,
+    "dependency_vulnerability_count": 0,
+    "secret_scan_passed": true,
+    "license_check_passed": true,
+    "license": "MIT",
+    "clean_install_passed": true,
+    "package_dry_run_passed": true,
+    "package_file_count": 41,
+    "git_diff_check_passed": true,
+    "production_preview_http_smoke_passed": true,
+    "browser_workflow": {
+      "status": "passed",
+      "url": "http://127.0.0.1:4174/",
+      "title": "Punch Freeze Diff",
+      "automatic_change_count": 5,
+      "source_evidence_row_count": 5,
+      "console_warning_or_error_count": 0,
+      "framework_overlay_count": 0,
+      "horizontal_page_overflow": false
+    },
+    "accessibility_responsive_proof": {
+      "status": "passed",
+      "axe_violations": 0,
+      "keyboard_file_selection_focus": "passed",
+      "minimum_interactive_target": "44 CSS pixels",
+      "horizontal_overflow": "none at 390, 820, and 1440 CSS pixels",
+      "screenshots_inspected": 6,
+      "screenshots": [
+        "/tmp/punch-freeze-diff-proof.1E8Kgv/desktop-light-results.png",
+        "/tmp/punch-freeze-diff-proof.1E8Kgv/desktop-dark-results.png",
+        "/tmp/punch-freeze-diff-proof.1E8Kgv/tablet-light-results.png",
+        "/tmp/punch-freeze-diff-proof.1E8Kgv/tablet-dark-results.png",
+        "/tmp/punch-freeze-diff-proof.1E8Kgv/phone-light-results.png",
+        "/tmp/punch-freeze-diff-proof.1E8Kgv/phone-dark-results.png"
+      ]
+    }
+  },
+  "commands": [
+    "npm ci",
+    "npm run validate",
+    "npm pack --dry-run",
+    "git diff --check",
+    "npm run preview -- --port 4174",
+    "curl --fail --silent --show-error http://127.0.0.1:4174/"
+  ],
+  "observations": [
+    "The full matrix passed from one post-fix source state: 32 unit tests and 25 active Playwright checks with 65 intentional cross-project skips.",
+    "Manual screenshot inspection found clipped source-evidence columns in the first tablet and phone captures; the result rows were changed to stacked evidence cards, all six projects passed again, and every replacement image was inspected.",
+    "The in-app Browser completed the real production-preview workflow with the two invented CSV fixtures and automatic inline output.",
+    "No warnings or findings were suppressed. The project audit found zero credential or policy findings and npm audit found zero vulnerabilities.",
+    "The workflow reports literal CSV differences only and does not decide scope, entitlement, responsibility, cause, completion, quality, safety, compliance, payment, or legal rights."
+  ],
+  "proof_fields": {
+    "local": "passed_fixture_backed",
+    "publication": "not_attempted",
+    "hosted": "not_attempted",
+    "production": "not_attempted",
+    "provider": "not_attempted",
+    "payment": "not_attempted",
+    "usage": "not_proven",
+    "buyer": "not_proven",
+    "demand": "not_proven"
+  },
+  "warning_issue_triage": {
+    "status": "resolved_or_documented",
+    "suppression": "not_suppressed",
+    "details": "The initial narrow-screen clipping was fixed and revalidated. No remaining release warning or finding is open."
+  }
+}

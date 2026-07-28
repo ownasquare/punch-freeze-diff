@@ -1,0 +1,7 @@
+Item ID,Description,Location,Assigned To,Status,Notes
+P-001,"Patch wall, north side",Unit 101,Acme Drywall,Open,First walk
+P-002,Replace cracked tile,Unit 102,Tile Co,Closed,Verified
+P-003,Adjust door,Unit 103,Doors LLC,Open,
+P-004,Paint trim,Unit 104,Paint LLC,Open,
+P-006,Replace outlet cover,Unit 106,Electric Co,Open,
+P-007,Check window latch,Unit 107,Window Co,Awaiting review,

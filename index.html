@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Compare an earlier and current punch-list CSV to see what changed."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>Punch Freeze Diff</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#file-workflow">Skip to file comparison</a>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Punch-list change check</p>
+        <h1>See what moved after the walkthrough.</h1>
+        <p class="lede">
+          Add the earlier punch list, then the current one. The comparison stays
+          on this device and starts as soon as both CSVs are ready.
+        </p>
+      </header>
+
+      <section
+        id="file-workflow"
+        class="file-workflow"
+        aria-labelledby="file-workflow-title"
+      >
+        <h2 id="file-workflow-title" class="visually-hidden">
+          Select punch-list files
+        </h2>
+
+        <div class="file-grid">
+          <article class="file-step" data-file-card="earlier">
+            <div class="step-heading">
+              <span class="step-number" aria-hidden="true">1</span>
+              <div>
+                <h3>Earlier list</h3>
+                <p>The agreed baseline or prior walkthrough export</p>
+              </div>
+            </div>
+            <label class="drop-zone" data-drop-zone="earlier">
+              <input
+                id="earlier-file"
+                class="file-input"
+                type="file"
+                accept=".csv,text/csv"
+                aria-label="Earlier list"
+                data-file-input="earlier"
+              />
+              <span class="drop-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <title>Upload earlier list</title>
+                  <path
+                    d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5V19h14v-4.5"
+                  />
+                </svg>
+              </span>
+              <span class="drop-title" data-file-title="earlier">
+                Choose earlier CSV
+              </span>
+              <span class="drop-detail" data-file-detail="earlier">
+                or drop it here
+              </span>
+            </label>
+          </article>
+
+          <article class="file-step" data-file-card="current">
+            <div class="step-heading">
+              <span class="step-number" aria-hidden="true">2</span>
+              <div>
+                <h3>Current list</h3>
+                <p>The revised export you need to check now</p>
+              </div>
+            </div>
+            <label class="drop-zone" data-drop-zone="current">
+              <input
+                id="current-file"
+                class="file-input"
+                type="file"
+                accept=".csv,text/csv"
+                aria-label="Current list"
+                data-file-input="current"
+              />
+              <span class="drop-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <title>Upload current list</title>
+                  <path
+                    d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5V19h14v-4.5"
+                  />
+                </svg>
+              </span>
+              <span class="drop-title" data-file-title="current">
+                Choose current CSV
+              </span>
+              <span class="drop-detail" data-file-detail="current">
+                or drop it here
+              </span>
+            </label>
+          </article>
+        </div>
+
+        <div class="workflow-meta">
+          <p class="privacy-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M7 10V8a5 5 0 0110 0v2m-11 0h12v10H6V10z" />
+            </svg>
+            Files never leave this browser.
+          </p>
+          <button
+            class="text-button"
+            type="button"
+            data-swap-files
+            hidden
+            aria-label="Swap earlier and current files"
+          >
+            Swap file roles
+          </button>
+        </div>
+      </section>
+
+      <div
+        class="notice"
+        data-notice
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+        hidden
+      ></div>
+
+      <section
+        class="results"
+        data-results
+        aria-labelledby="results-title"
+        hidden
+      >
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">Change-only review</p>
+            <h2 id="results-title">Punch changes</h2>
+            <p class="comparison-label" data-comparison-label></p>
+          </div>
+          <div class="download-actions" data-download-actions hidden>
+            <button class="download-button" type="button" data-download="csv">
+              Download CSV
+            </button>
+            <button
+              class="download-button"
+              type="button"
+              data-download="markdown"
+            >
+              Download notes
+            </button>
+          </div>
+        </div>
+
+        <ul
+          class="summary-grid"
+          data-summary
+          aria-label="Punch-list change totals"
+        ></ul>
+
+        <div class="warnings" data-warnings hidden>
+          <h3>Check these file details</h3>
+          <ul data-warning-list></ul>
+        </div>
+
+        <div class="empty-state" data-empty-state hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5 12.5l4 4L19 6.5" />
+          </svg>
+          <div>
+            <h3>No punch changes found</h3>
+            <p>The tracked items and fields match across both files.</p>
+          </div>
+        </div>
+
+        <section
+          class="table-wrap"
+          data-change-table-wrap
+          aria-label="Punch changes table; scroll horizontally for more columns"
+          hidden
+        >
+          <a class="table-skip" href="#after-change-table">Skip change table</a>
+          <table>
+            <caption class="visually-hidden">
+              Changed punch-list items
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Change</th>
+                <th scope="col">Item</th>
+                <th scope="col">What moved</th>
+                <th scope="col">Earlier</th>
+                <th scope="col">Current</th>
+              </tr>
+            </thead>
+            <tbody data-change-rows></tbody>
+          </table>
+        </section>
+
+        <p id="after-change-table" class="boundary-note">
+          This compares recorded CSV values. It does not decide whether a change
+          is valid, owed, complete, or contractually in scope.
+        </p>
+      </section>
+    </main>
+
+    <noscript>
+      <p class="noscript">Turn on JavaScript to compare your CSV files locally.</p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
