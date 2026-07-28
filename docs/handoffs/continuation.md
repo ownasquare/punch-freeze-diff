@@ -36,9 +36,11 @@ active Playwright checks; all six light/dark phone/tablet/desktop captures were 
 narrow-screen evidence-card correction. The in-app Browser also completed the two-file production
 preview workflow with invented fixtures and no console warning, error, overlay, or page overflow.
 
-The next incomplete stage is the coherent validated `main` commit, followed by scoped public GitHub
-publication, independent remote readback, the immutable completed-app record, lane completion, and
-automation handoff refresh. Use
-`docs/punch-freeze-diff/validation-receipt.json` as the publication receipt. Do not call the app
-complete until local and remote `main` are equal, the registry record exists, and the state helper
-returns `complete`.
+The validated implementation commit is
+`a15fc41d5b50fa77db6b0a741c1e6dd830c91867`, and its first scoped publication verified public
+`ownasquare/punch-freeze-diff` on default `main` with the same remote SHA. The next incomplete stage
+is the evidence-only commit containing publication readback and the `.mdc` handoff, followed by a
+second scoped push, the state GitHub receipt, the immutable completed-app record, lane completion,
+and automation handoff refresh. Use `docs/punch-freeze-diff/validation-receipt.json` as the
+publication receipt. Do not call the app complete until final local and remote `main` are equal, the
+registry record exists, and the state helper returns `complete`.

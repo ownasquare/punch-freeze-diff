@@ -1,0 +1,192 @@
+---
+description: "Punch Freeze Diff release and continuation handoff"
+alwaysApply: false
+---
+
+# Punch Freeze Diff Release Handoff
+
+## INVENTORY NEXT ITEMS
+
+No release-blocking product item was found.
+
+Evidence scanned:
+
+- All parser, normalization, diff, export, browser, style, test, audit, package, security, product,
+  architecture, completion, and receipt files in
+  `/Users/fortunevieyra/Documents/Github/ai-projects/factory-apps/lane-13/punch-freeze-diff`.
+- The complete local matrix: 32 unit tests, 25 active Playwright checks, six light/dark responsive
+  screenshots, axe, keyboard, touch-target, overflow, network, console, dependency, credential,
+  license, install, package, build, and Git whitespace gates.
+- A direct production-preview workflow in the Codex in-app Browser using the invented earlier and
+  current CSV fixtures.
+- The immutable claim, qualification dossier, Lane 13 state, durable queue, public repository
+  readback, and scoped publisher receipt.
+
+One deliberate future-proof item remains outside this release:
+
+- **Who:** future Punch Freeze Diff maintainer.
+- **What:** optional Firefox and WebKit browser-engine validation.
+- **How discovered:** the release matrix is intentionally Chromium-backed; the six required
+  viewport/appearance projects passed, but other engines were not in the accepted scope.
+- **Where:** `playwright.config.ts` and `playwright/punch-freeze-diff.spec.ts`.
+- **When:** only if a later release claims explicit Firefox, Safari, or WebKit compatibility.
+- **Detailed description:** this is not a current functional defect or a release blocker. Add other
+  engines only when the compatibility claim is deliberately expanded and the extra runtime cost is
+  justified.
+- **Acceptance criteria:**
+  - Add explicit Firefox and WebKit projects.
+  - Run the same automatic two-file result, axe, overflow, keyboard, and download checks.
+  - Inspect engine-specific phone, tablet, and desktop evidence where behavior differs.
+- **Definition of done:** all added projects pass without weakening current assertions or hiding
+  engine-specific warnings.
+- **Reason:** current proof establishes Chromium behavior only.
+- **Priority:** P3.
+- **Why this priority:** no accepted requirement or observed failure depends on another engine.
+- **Regression prevention:** keep the current Chromium matrix unchanged and add, rather than
+  replace, engine coverage.
+- **Testing:** Playwright E2E only; Cypress must not be introduced because this is not React and
+  Cypress E2E is prohibited.
+- **Audit policies:** minimum-interaction contract, frontend proof, current runbook validation,
+  warning triage, and truthful proof labels.
+- **Other considerations:**
+  - Do not claim Safari or Firefox support before direct engine proof.
+  - Do not add hosted infrastructure merely to run this optional matrix.
+
+## 1. Project Identity & Strategic Context
+
+- Project: Punch Freeze Diff.
+- Purpose: turn an earlier and current punch-list CSV into a literal, source-linked change
+  register for a GC project manager or superintendent after an agreed walkthrough baseline.
+- Success criteria: stable-ID comparison; added, removed, reopened, closed, and field-change
+  output; source rows and old/new values; automatic result after two essential file selections.
+- Hard boundary: never decide scope, entitlement, responsibility, cause, completion, quality,
+  safety, compliance, payment, or legal rights.
+- Design: local-first, minimum interaction, no account, credentials, provider, storage, telemetry,
+  navigation, redundant submit, or view-results action.
+
+## 2. Current System State & Architecture Map
+
+- App path:
+  `/Users/fortunevieyra/Documents/Github/ai-projects/factory-apps/lane-13/punch-freeze-diff`.
+- Public repository: `https://github.com/ownasquare/punch-freeze-diff`.
+- Branch: `main`.
+- Validated implementation SHA: `a15fc41d5b50fa77db6b0a741c1e6dd830c91867`.
+- Final evidence-only SHA: use public remote `main` and the immutable global completed-app record;
+  this file is itself part of that follow-up commit and cannot self-name it.
+- Flow: local file inputs -> bounded CSV parser -> explicit header/ID normalization ->
+  deterministic diff -> semantic DOM result -> optional local CSV/Markdown download.
+- No server, database, remote upload, runtime dependency, authentication, or provider exists.
+
+## 3. Critical Decisions & Reasoning History
+
+- Two ordered inputs are essential because reversing them reverses added/removed,
+  reopened/closed, and old/new meaning.
+- A separate Run action was removed; analysis starts automatically after both valid files exist.
+- Identity is explicit stable ID only; fuzzy description matching was rejected as unsafe.
+- Unknown statuses remain literal changes; reopened/closed require bounded recognized status groups.
+- Duplicate headers and IDs fail closed because source meaning would be ambiguous.
+- Tablet and phone results use stacked evidence cards after manual screenshots exposed clipped table
+  columns; desktop retains the compact table.
+
+## 4. Recent Work & Iteration Log (High Priority)
+
+- Qualified Punch Freeze Diff against all current repositories, claims, records, app directories,
+  rejections, and all 30 lane states.
+- Atomically reserved claim `20260727T175823-0700-lane13-punch-freeze-diff`.
+- Built the complete TypeScript/Vite app, 32 unit tests, 25 active Playwright checks, audit tooling,
+  open-source files, product docs, receipt, and handoffs.
+- Fixed status alias, stable-ID alias, duplicate-header, exact source-evidence, and responsive
+  clipping gaps discovered during direct review.
+- Published public `ownasquare/punch-freeze-diff` through the scoped publisher without changing the
+  global GitHub account.
+
+## 5. Testing, Validation & Quality Framework
+
+- `npm ci`: passed; zero vulnerabilities.
+- `npm run validate`: passed from the final implementation/documentation state.
+- Unit: 32/32 across four files.
+- Playwright: 25 active passed; 65 intentional cross-project skips; zero failed.
+- Axe: zero violations in all six projects.
+- Responsive/appearance: phone, tablet, and desktop in light and dark; all six inspected.
+- Project audit: 33 files before this handoff, zero credential or policy findings, MIT, zero
+  runtime dependencies.
+- Package dry-run and `git diff --check`: passed.
+- Direct in-app Browser production-preview workflow: passed with two invented CSV files, five
+  automatic result rows, no console warning/error, no overlay, and no page overflow.
+
+## 6. Debugging History & Failure Modes
+
+- `RE-OPENED` initially normalized outside the recognized set; the bounded alias was added.
+- Common construction item-number headers were initially too narrow; explicit aliases were added.
+- Duplicate normalized headers initially risked silent collapse; they now fail closed.
+- Initial result rows omitted exact old/new values and source rows; both UI and downloads now retain
+  them.
+- Automated page-overflow checks did not catch table content clipped inside its own container;
+  manual image inspection did, leading to stacked narrow-screen evidence cards and a container-fit
+  assertion.
+- The first scoped publisher call saw GitHub before its default-branch field propagated. Direct API
+  readback showed public `main`; the immediate scoped retry passed with equal SHAs.
+
+## 7. Established Processes & Effective Patterns
+
+- Read Lane 13 state before every stage and stop if status or closeout scope changes.
+- Replace the full durable queue at checkpoints; remove only directly tested steps.
+- Use the in-app Browser for direct rendered proof and repository Playwright for reproducible E2E.
+- Inspect every screenshot; page-level overflow alone is insufficient for inner evidence regions.
+- Keep public source, hosted, production, provider, payment, and demand proof separate.
+- Publish only through
+  `/Users/fortunevieyra/.codex/bin/codex-ai-project-github-publish.py`.
+
+## 8. Risks, Technical Debt & Strict Preservation Rules
+
+- Preserve the immutable claim, qualification scores, stable-ID boundary, source-row provenance,
+  formula-safe export, receipt, and completed-app record.
+- Do not add fuzzy item matching, contractual conclusions, authentication, remote storage,
+  telemetry, payments, or a provider without fresh qualification and authorization.
+- Do not replace Playwright with Cypress E2E.
+- Do not call public pain research buyer, demand, usage, payment, revenue, hosted, or production
+  proof.
+- Cross-browser proof beyond Chromium is deliberately deferred, not silently claimed.
+
+## 9. Key Artifacts & References
+
+- Claim:
+  `/Users/fortunevieyra/Documents/Github/ai-projects/docs/1000-apps-100-days/registry/claims/20260727T175823-0700-lane13-punch-freeze-diff.md`.
+- Qualification:
+  `/Users/fortunevieyra/Documents/Github/ai-projects/docs/1000-apps-100-days/runs/2026-07-27-lane-13-property-facilities-construction-cycle-02.md`.
+- State:
+  `/Users/fortunevieyra/Documents/Github/ai-projects/docs/1000-apps-100-days/state/lane-13.json`.
+- Receipt:
+  `/Users/fortunevieyra/Documents/Github/ai-projects/factory-apps/lane-13/punch-freeze-diff/docs/punch-freeze-diff/validation-receipt.json`.
+- Completion:
+  `/Users/fortunevieyra/Documents/Github/ai-projects/factory-apps/lane-13/punch-freeze-diff/docs/punch-freeze-diff/completion.md`.
+- External screenshot proof: `/tmp/punch-freeze-diff-proof.1E8Kgv`.
+
+## 10. Next Steps & Prioritized Backlog
+
+- Immediate release closeout: push this evidence-only commit, verify final local/remote main
+  equality, record GitHub in Lane 13 state, create the immutable completed-app record, then call
+  `complete-app` only after the queue is empty.
+- Refresh automation memory, live TOML next steps, automation handoff, and the home-scope mirror
+  handoff.
+- Optional P3 future work: add Firefox/WebKit proof only if compatibility scope expands.
+- No filler feature work is authorized after lane completion.
+
+## 11. Continuation & Working Style Instructions
+
+- Prefer direct evidence over status prose.
+- Preserve minimum interaction and explain every essential extra action.
+- Treat all construction conclusions as human decisions outside the transformation.
+- Use invented fixtures only.
+- Keep the app locally complete without paid credentials.
+- Re-run the full matrix after any behavior, parser, export, or responsive change.
+
+## 12. Confidence & Freshness Assessment
+
+- Identity, implementation, validation, screenshots, browser workflow, initial publication, and
+  validated implementation SHA: ✅ High — verified in this session.
+- Final evidence-only SHA: ⚠️ Medium inside this self-referential file; authoritative in the global
+  completed-app record, Lane 13 state, and public remote `main` after closeout.
+- Hosted, production, provider, payment, revenue, buyer, usage, and demand: ✅ High that none is
+  claimed or proven.
+- Firefox/WebKit behavior: ❓ Low — deliberately untested and unclaimed.

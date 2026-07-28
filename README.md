@@ -90,9 +90,10 @@ Source row numbers and old/new values remain visible.
 
 Punch Freeze Diff is a local open-source experiment. Its fixture-backed local workflow, unit,
 browser, accessibility, responsive, package, dependency, credential-shape, and license gates have
-passed. Public GitHub publication and exact commit evidence are recorded in the completion document
-only after remote readback. There is no hosted, production, provider, payment, buyer, usage,
-retention, revenue, or demand proof. Public problem and workaround evidence is not market proof.
+passed. Its source is published on public GitHub `main`; exact validation and publication evidence
+is recorded in the completion document and global registry after remote readback. There is no
+hosted, production, provider, payment, buyer, usage, retention, revenue, or demand proof. Public
+problem and workaround evidence is not market proof.
 
 ## License
 

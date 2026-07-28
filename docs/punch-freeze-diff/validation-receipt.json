@@ -49,7 +49,7 @@
     "type_check_passed": true,
     "build_passed": true,
     "project_audit_passed": true,
-    "project_audit_file_count": 33,
+    "project_audit_file_count": 34,
     "credential_finding_count": 0,
     "policy_finding_count": 0,
     "runtime_dependency_count": 0,
@@ -60,7 +60,7 @@
     "license": "MIT",
     "clean_install_passed": true,
     "package_dry_run_passed": true,
-    "package_file_count": 41,
+    "package_file_count": 42,
     "git_diff_check_passed": true,
     "production_preview_http_smoke_passed": true,
     "browser_workflow": {
@@ -107,7 +107,7 @@
   ],
   "proof_fields": {
     "local": "passed_fixture_backed",
-    "publication": "not_attempted",
+    "publication": "passed_public_main",
     "hosted": "not_attempted",
     "production": "not_attempted",
     "provider": "not_attempted",
@@ -119,6 +119,16 @@
   "warning_issue_triage": {
     "status": "resolved_or_documented",
     "suppression": "not_suppressed",
-    "details": "The initial narrow-screen clipping was fixed and revalidated. No remaining release warning or finding is open."
+    "details": "The initial narrow-screen clipping was fixed and revalidated. The first publisher readback briefly observed GitHub before its default-branch field propagated; direct API readback and the immediate scoped retry verified public main and equal source SHA. No release warning or finding remains open."
+  },
+  "publication_receipt": {
+    "verified_at": "2026-07-27T18:44:44-07:00",
+    "repository_url": "https://github.com/ownasquare/punch-freeze-diff",
+    "visibility": "public",
+    "default_branch": "main",
+    "verified_source_sha": "a15fc41d5b50fa77db6b0a741c1e6dd830c91867",
+    "local_remote_equal": true,
+    "api_readback": true,
+    "note": "This receipt records the validated implementation SHA. The immutable global completed-app record stores the final evidence-only follow-up SHA because a committed receipt cannot name the commit that contains its own update."
   }
 }

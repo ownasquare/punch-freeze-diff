@@ -29,9 +29,9 @@ the download controls appear only after the result already exists.
 - Browser matrix: desktop, tablet, and phone in automatic light and dark appearance.
 - Accessibility: zero axe violations across all six projects; keyboard focus and 44-pixel targets
   passed.
-- Project audit: 33 files, zero credential findings, zero policy findings, MIT license, and zero
+- Project audit: 34 files, zero credential findings, zero policy findings, MIT license, and zero
   runtime dependencies.
-- Package dry-run: 41 files, 34.8 kB packed and 124.2 kB unpacked.
+- Package dry-run: 42 files, 38.7 kB packed and 136.8 kB unpacked.
 - Real local workflow: the in-app Browser selected both invented CSV fixtures against the
   production preview, observed five automatic source-linked changes, no page overflow, no
   framework overlay, and no console warnings or errors.
@@ -43,20 +43,32 @@ the download controls appear only after the result already exists.
 
 ## Commit Evidence
 
-The validated `main` commit is created only after this documentation and receipt are coherent.
-The exact implementation, evidence, and final publication SHAs are appended after scoped
-publication so the document never claims a commit that does not yet exist.
+- App path:
+  `/Users/fortunevieyra/Documents/Github/ai-projects/factory-apps/lane-13/punch-freeze-diff`
+- Branch: `main`.
+- Validated implementation commit: `a15fc41d5b50fa77db6b0a741c1e6dd830c91867`.
+- Validated implementation paths: 43.
+- Critical committed-head checks: 32/32 unit tests and production build passed.
+- The immutable global completed-app record stores the final evidence-only follow-up SHA because a
+  committed document cannot name the commit containing its own update.
 
 ## Push Evidence
 
-The reserved public repository is `ownasquare/punch-freeze-diff`. Publication and independent API
-readback are appended only after local `main`, remote `main`, visibility, default branch, and URL
-have been verified.
+- Repository: `https://github.com/ownasquare/punch-freeze-diff`.
+- Visibility: public.
+- Default branch: `main`.
+- Validated source local SHA: `a15fc41d5b50fa77db6b0a741c1e6dd830c91867`.
+- Validated source remote SHA: `a15fc41d5b50fa77db6b0a741c1e6dd830c91867`.
+- Scoped publisher: `push_verified=true`; global GitHub account switching was not performed.
+- Independent GitHub API readback: owner/name, public visibility, default `main`, and remote SHA
+  matched.
+- This evidence-only update is pushed once more; the global registry and lane state store that
+  final equal SHA.
 
 ## Proof labels
 
 - Local proof: passed with invented fixtures.
-- Public source publication: not yet attempted.
+- Public source publication: passed on public `main`.
 - Hosted proof: none.
 - Production proof: none.
 - Provider proof: none.
